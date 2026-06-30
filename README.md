@@ -1,4 +1,7 @@
-# Premium Interactive Lamp Login Page
+#Lamp Login Page
+
+User:- yogeskalmodiya@gmail.com
+password :- Yogesh@123
 
 A cinematic, responsive lamp-controlled login page built with plain HTML, CSS, and vanilla JavaScript.
 
@@ -32,4 +35,4 @@ npx serve .
 
 ## Interaction
 
-Pull the yellow switch downward to toggle the lamp. When the light turns on, the login card appears. Submit valid credentials to trigger the loading state and transition into the portfolio homepage.
+
